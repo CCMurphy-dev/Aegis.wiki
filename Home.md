@@ -4,5 +4,7 @@ A macOS menu bar replacement for [Yabai](https://github.com/koekeishiya/yabai) w
 
 ## Pages
 
-- **[Installation](Installation)** - Setup guide for Aegis and Yabai integration
+- **[Installation](Installation)** - Requirements, setup guide, yabai integration
+- **[Configuration](Configuration)** - Settings, config file locations, advanced options
 - **[Troubleshooting](Troubleshooting)** - Common issues and fixes
+- **[Architecture](Architecture)** - Technical overview for developers
