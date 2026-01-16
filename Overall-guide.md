@@ -163,13 +163,15 @@ If SA shows "Not loaded", click it to load with an admin prompt.
 ## Features
 
 ### Menu Bar Components
+<img width="1800" height="45" alt="image" src="https://github.com/user-attachments/assets/1c466638-e4da-402f-b707-5d9df060e04b" />
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │ [Layout] │ [1 🌐📧] │ [2 💻📝] │ [3 🎵] │     ⊙     │ 🔋 📶 10:30 │
 └─────────────────────────────────────────────────────────────────────┘
      ↑            ↑                              ↑           ↑
-  Actions   Space indicators               Notch area   System status
+  Context   Space indicators               Notch area   System status
+  button
 ```
 
 ### Space Indicators
@@ -180,7 +182,7 @@ Each space shows:
 - **Active state** highlighting for the current space
 - **Stack badges** showing stacked window count
 
-### Layout Actions Button
+### Context Button
 
 Left-click cycles through layout actions. Right-click opens the full context menu.
 
@@ -195,7 +197,7 @@ The notch area displays contextual information:
 |---------|---------|
 | Volume change | Volume icon + progress bar |
 | Brightness change | Brightness icon + progress bar |
-| Music playing | Album art + animated visualizer |
+| Music playing | Album art + animated visualizer +/- track info |
 | Bluetooth device connects | Device icon + name + battery ring |
 | Bluetooth device disconnects | Device icon + name + "Disconnected" |
 | Focus mode enabled | Focus icon + mode name + "On" |
